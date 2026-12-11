@@ -31,6 +31,10 @@ describe("createPullRequestTitleValidator", () => {
     "join",
     "snapshot",
     "restrict",
+    "show",
+    "hide",
+    "count",
+    "run",
   ])("accepts '%s' as a default verb", (verb) => {
     const validate = createPullRequestTitleValidator();
 
@@ -109,7 +113,7 @@ describe("createPullRequestTitleValidator", () => {
     const validate = createPullRequestTitleValidator();
 
     expect(() => validate({ title: "feat: ship logging" })).toThrow(
-      "PR subject must start with an allowed imperative verb, for example: 'add', 'adjust', 'attribute', 'block', 'bump', 'change', 'clean', 'create', 'decrease', 'disable', 'document', 'drop', 'enable', 'exclude', 'export', 'expose', 'fix', 'force', 'implement', 'improve', 'include', 'increase', 'introduce', 'join', 'lower', 'make', 'migrate', 'move', 'pass', 'raise', 'refactor', 'remove', 'rename', 'replace', 'resolve', 'restrict', 'retain', 'revert', 'simplify', 'snapshot', 'split', 'support', 'update', 'upgrade', 'use'.",
+      "PR subject must start with an allowed imperative verb, for example: 'add', 'adjust', 'attribute', 'block', 'bump', 'change', 'clean', 'count', 'create', 'decrease', 'disable', 'document', 'drop', 'enable', 'exclude', 'export', 'expose', 'fix', 'force', 'hide', 'implement', 'improve', 'include', 'increase', 'introduce', 'join', 'lower', 'make', 'migrate', 'move', 'pass', 'raise', 'refactor', 'remove', 'rename', 'replace', 'resolve', 'restrict', 'retain', 'revert', 'run', 'show', 'simplify', 'snapshot', 'split', 'support', 'update', 'upgrade', 'use'.",
     );
   });
 
