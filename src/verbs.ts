@@ -52,6 +52,7 @@ export const defaultImperativeVerbs = [
   "start",
   "stop",
   "support",
+  "tag",
   "ungroup",
   "unload",
   "update",
