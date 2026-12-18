@@ -2,6 +2,7 @@ Object.defineProperty(exports, Symbol.toStringTag, { value: 'Module' });
 
 //#region src/verbs.ts
 const defaultImperativeVerbs = [
+	"accept",
 	"add",
 	"adjust",
 	"allow",
@@ -9,7 +10,10 @@ const defaultImperativeVerbs = [
 	"block",
 	"bump",
 	"change",
+	"clarify",
 	"clean",
+	"configure",
+	"convert",
 	"count",
 	"create",
 	"decrease",
@@ -19,11 +23,13 @@ const defaultImperativeVerbs = [
 	"drop",
 	"enable",
 	"exclude",
+	"explain",
 	"export",
 	"expose",
 	"finish",
 	"fix",
 	"force",
+	"generate",
 	"group",
 	"hide",
 	"implement",
@@ -38,12 +44,15 @@ const defaultImperativeVerbs = [
 	"migrate",
 	"move",
 	"pass",
+	"prevent",
 	"raise",
 	"refactor",
+	"reject",
 	"remove",
 	"rename",
 	"replace",
 	"resolve",
+	"restore",
 	"restrict",
 	"retain",
 	"revert",
@@ -55,11 +64,13 @@ const defaultImperativeVerbs = [
 	"start",
 	"stop",
 	"support",
+	"tag",
 	"ungroup",
 	"unload",
 	"update",
 	"upgrade",
-	"use"
+	"use",
+	"validate"
 ];
 
 //#endregion
